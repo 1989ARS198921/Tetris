@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тетрис</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f0f0f0;
+      font-family: sans-serif;
+    }
+
+    .game-board {
+      display: grid;
+      grid-template-columns: repeat(10, 30px);
+      grid-template-rows: repeat(20, 30px);
+      gap: 1px;
+      border: 2px solid #333;
+      background-color: #111;
+    }
+
+    .cell {
+      width: 30px;
+      height: 30px;
+      background-color: #222;
+    }
+
+    .filled {
+      background-color: #4CAF50; /* можно изменить цвет */
+    }
+  </style>
+</head>
+<body>
+  <div id="game-board" class="game-board"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
